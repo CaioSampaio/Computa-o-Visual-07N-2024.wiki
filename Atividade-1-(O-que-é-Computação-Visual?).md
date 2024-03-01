@@ -19,3 +19,6 @@ Atividade em grupo de até 4 pessoas.
 
 ## **RESPOSTA**
 
+### Caio Sampaio - RA 10391053
+
+### Guilherme Picoli - RA 
