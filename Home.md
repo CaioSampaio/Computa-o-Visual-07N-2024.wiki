@@ -6,4 +6,7 @@ Grupo:
 
 ## Execício e Avaliações
 
+Execícios:
+  * [Atividade 1 (O que é Computação Visual?) - Entrega até 05/03/2024 23:59](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/wiki/Atividade-1-(O-que-%C3%A9-Computa%C3%A7%C3%A3o-Visual%3F))
 
+Avaliações:
