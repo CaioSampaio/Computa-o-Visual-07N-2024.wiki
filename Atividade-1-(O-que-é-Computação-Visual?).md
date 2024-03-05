@@ -23,4 +23,6 @@ Atividade em grupo de até 4 pessoas.
 
 Acredito que Computação Visual seja campo da computação que estuda o processamento, visualização e algoritmos de imagens, gráficos e dados visuais. Assim, creio que veremos na disciplina sobre computação gráfica, algoritmos de tratamento de imagem, algoritmos de manipulação imagens e outros dados visuais, algoritmos de armazenamento de dados visuais e processamento de imagens.
 
-### Guilherme Picoli - RA 
+### Guilherme Picoli - RA RA 10389843
+
+Computação Visual é um viés da computação que estuda manipulação de imagens, vídeos e renderizações 3D, apresentando métodos de processar, melhorar, comprimir e interpretar, via algoritmos, esses tipos de informações.
