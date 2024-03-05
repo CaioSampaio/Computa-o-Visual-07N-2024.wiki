@@ -21,4 +21,6 @@ Atividade em grupo de até 4 pessoas.
 
 ### Caio Sampaio - RA 10391053
 
+Acredito que Computação Visual seja campo da computação que estuda o processamento e algoritmos de imagens, gráficos e dados visuais. Creio que veremos na disciplina sobre computação gráfica, algoritmos de tratamento de imagem, algoritmos de manipulação imagens e outros dados visuais, algoritmos de armazenamento de dados visuais e processamento de imagens.
+
 ### Guilherme Picoli - RA 
