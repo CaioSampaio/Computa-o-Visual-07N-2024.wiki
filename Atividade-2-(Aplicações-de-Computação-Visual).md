@@ -26,6 +26,8 @@ Atividade em grupo de até 4 pessoas.
 
 Computação Gráfica
 
+A Computação Gráfica estuda e elabora algoritmos e técnicas para gerar imagens com o uso de computadores. Sua aplicação envolve diversas áreas de conhecimento, da engenharia à medicina, de simuladores à animação. Uma aplicação comum é a Visualização 3D.
+
 Processamento de Imagens
 
 Visão Computacional
