@@ -56,5 +56,7 @@ Dessa forma, a aplicação da Visão Computacional na detecção do olho, isto �
 ### Referências
 
 Manssour, Isabel Harb, and Cohen, Marcelo. (2006). Introdução à Computação Gráfica. In RITA, volume 13, number 2.
+
 Queiroz, José E. R. de, and Gomes, Herman M. (2001). Introdução ao Processamento Digital de Imagens. In RITA, volume 8, number 1.
+
 Milano, Danilo de, and Honorato, Luciano B. (2010). Visão Computacional. In UNICAMP Faculdade de Tecnologia, 2010.
