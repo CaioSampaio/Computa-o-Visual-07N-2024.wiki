@@ -44,3 +44,17 @@ Dessa maneira, a área de estudo do Processamento de Imagens é bastante ampla e
 
 
 Visão Computacional
+
+A Visão Computacional foca-se na extração de imagens, para o computador, por meio de câmeras, sensores e outros dispositivos, possibilitando a manipulação, reconhecimento e análise dos objetos e componentes da imagem, buscando propiciar ao computador vários dados visuais para execução de atividades inteligentes. Assim, pode-se aplicar a Visão Computacional na detecção do olho.
+
+O rastreio de objetos emprega técnicas para a detecção de objetos durante a sua movimentação pela imagem. Entre as técnicas mais empregadas estão: pontos; formas geométricas; silhuetas e contornos de objetos; modelos de forma articulada. Desse modo, o rastreio, ou detecção, do olho visa detectar a direção a qual o indivíduo está olhando, permitindo, por exemplo, a movimentação do cursor do mouse pelo olhar.
+
+Para isso, pode-se empregar dois métodos: detecção ativa, por meio da iluminação da pupila por luz infravermelha, e detecção passiva, que utiliza fontes de luz visíveis ou eletromagnéticas.
+
+Dessa forma, a aplicação da Visão Computacional na detecção do olho, isto é, no rastreio do olho, é de suma importância para o desenvolvimento de sistemas com alto nível de acessibilidade.
+
+### Referências
+
+Manssour, Isabel Harb, and Cohen, Marcelo. (2006). Introdução à Computação Gráfica. In RITA, volume 13, number 2.
+Queiroz, José E. R. de, and Gomes, Herman M. (2001). Introdução ao Processamento Digital de Imagens. In RITA, volume 8, number 1.
+Milano, Danilo de, and Honorato, Luciano B. (2010). Visão Computacional. In UNICAMP Faculdade de Tecnologia, 2010.
