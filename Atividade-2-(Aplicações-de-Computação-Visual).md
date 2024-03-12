@@ -24,7 +24,7 @@ Atividade em grupo de até 4 pessoas.
 ### Caio Sampaio - RA 10391053
 ### Guilherme Picoli - RA 10389843
 
-Computação Gráfica
+**Computação Gráfica**
 
 A Computação Gráfica estuda e elabora algoritmos e técnicas para gerar imagens com o uso de computadores. Sua aplicação envolve diversas áreas de conhecimento, da engenharia à medicina, de simuladores à animação. Uma aplicação comum é a animação, que permite retratar o comportamento de objetos simulados ou factuais.
 
@@ -32,7 +32,7 @@ A animação gera-se a partir de uma sequência de imagens, uma ligeiramente dif
 
 Desse modo, a computação gráfica aponta-se como uma grande área de interesse nos estudos da Computação, sendo aplicada em nichos cada vez mais relevantes e comercialmente atrativos, como a animação, que tem se popularizado nos últimos anos. Sua importância acadêmica destaca-se também pelo emprego de várias outras técnicas ligadas a computação gráfica.
 
-Processamento de Imagens
+**Processamento de Imagens**
 
 O Processamento Digital de Imagens é um processo complexo que abrange várias tarefas interconectadas, sendo o primeiro passo a captura da imagem, seguida por um procedimento de digitalização para representá-la de forma adequada para tratamento computacional. Essa representação pode ser em duas ou mais dimensões. Com isso, inicia-se de fato o processamento pelo pré-processamento, ocorrendo a filtragem de ruídos e correção de distorções.
 
@@ -42,8 +42,7 @@ Na segmentação de imagens, é realizada a separação, em fragmentos ou objeto
 
 Dessa maneira, a área de estudo do Processamento de Imagens é bastante ampla e suas aplicações extravasam para outras disciplinas e campos de estudos. Ademais, a segmentação de imagens é largamente utilizada na computação visual.entação de imagens para a disjunção dos objetos do plano de fundo.
 
-
-Visão Computacional
+**Visão Computacional**
 
 A Visão Computacional foca-se na extração de imagens, para o computador, por meio de câmeras, sensores e outros dispositivos, possibilitando a manipulação, reconhecimento e análise dos objetos e componentes da imagem, buscando propiciar ao computador vários dados visuais para execução de atividades inteligentes. Assim, pode-se aplicar a Visão Computacional na detecção do olho.
 
