@@ -34,4 +34,13 @@ Desse modo, a computação gráfica aponta-se como uma grande área de interesse
 
 Processamento de Imagens
 
+O Processamento Digital de Imagens é um processo complexo que abrange várias tarefas interconectadas, sendo o primeiro passo a captura da imagem, seguida por um procedimento de digitalização para representá-la de forma adequada para tratamento computacional. Essa representação pode ser em duas ou mais dimensões. Com isso, inicia-se de fato o processamento pelo pré-processamento, ocorrendo a filtragem de ruídos e correção de distorções.
+
+Após isso, faz-se necessário diversas etapas para possibilitar a análise e identificação de objetos. Tais etapas podem ser: a extração de atributos e propriedade da imagem; remoção de objetos do plano de fundo; restauração e reconstrução; e classificação. Assim, o processamento de imagens busca, a partir de uma imagem factual, recompor uma cena. Podendo ser aplicado na segm
+
+Na segmentação de imagens, é realizada a separação, em fragmentos ou objetos, da imagem. Isso é alcançado por meio do emprego de algoritmos de segmentação, permitindo  a diferenciação das partes da imagem e dos objetos. A segmentação pode seguir as seguintes abordagens: limiarização; orientada a regiões; baseada em borda.
+
+Dessa maneira, a área de estudo do Processamento de Imagens é bastante ampla e suas aplicações extravasam para outras disciplinas e campos de estudos. Ademais, a segmentação de imagens é largamente utilizada na computação visual.entação de imagens para a disjunção dos objetos do plano de fundo.
+
+
 Visão Computacional
