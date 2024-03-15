@@ -36,6 +36,9 @@ Atividade em grupo de até 4 pessoas.
 
 ## **RESPOSTA**
 
+### Caio Sampaio - RA 10391053
+### Guilherme Picoli - RA 10389843
+
 # GIF
 
 O Graphics Interchange Format (GIF) é um formato do tipo Bitmap, com coloração de 8 bits, que utiliza o compressor LZW. Ele foi criado com o objetivo de facilitar a transferência e o armazenamento online de imagens, permitindo a inclusão de múltiplas imagens em um único arquivo, sendo amplamente suportado em diversas plataformas e sistemas, como MS-DOS, Macintosh,UNIX e Amiga.
@@ -44,12 +47,11 @@ Com isso, o GIF é baseado em Stream de dados (stream-based), consistindo em uma
 
 Além disso, este formato é capaz de armazenar dados de bitmap com profundidades de pixel de 1 a 8 bits, usando o modelo de cor RGB e dados de paleta. Embora possa armazenar várias imagens por arquivo, essa capacidade é pouco utilizada, e muitos visualizadores de arquivos GIF não suportam a exibição de múltiplas imagens. Ademais, os dados de imagem em um arquivo GIF são sempre comprimidos com LZW, um algoritmo que reduz o tamanho dos dados em até 40%.
 
-![i-declare-bakruptcy-bankrupt](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/assets/83010918/18f8e17a-de61-45c8-b181-2842f43d01a6)
+![tenor (1)](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/assets/83010918/c8f6c410-3977-45a9-bbef-60d12abfe3f2)
 
 ##Referencias
 
-### Caio Sampaio - RA 10391053
-### Guilherme Picoli - RA 10389843
+
 
 
 
