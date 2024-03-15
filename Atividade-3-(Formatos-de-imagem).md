@@ -50,7 +50,7 @@ Além disso, este formato é capaz de armazenar dados de bitmap com profundidade
 ![tenor (1)](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/assets/83010918/c8f6c410-3977-45a9-bbef-60d12abfe3f2)
 ![tenor (2)](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/assets/83010918/ebf69917-d491-4b59-ab71-3c64af9d8e3c)
 
-##Referencias
+## Referencias
 
 
 
