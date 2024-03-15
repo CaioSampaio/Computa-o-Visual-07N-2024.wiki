@@ -44,7 +44,7 @@ Com isso, o GIF é baseado em Stream de dados (stream-based), consistindo em uma
 
 Além disso, este formato é capaz de armazenar dados de bitmap com profundidades de pixel de 1 a 8 bits, usando o modelo de cor RGB e dados de paleta. Embora possa armazenar várias imagens por arquivo, essa capacidade é pouco utilizada, e muitos visualizadores de arquivos GIF não suportam a exibição de múltiplas imagens. Ademais, os dados de imagem em um arquivo GIF são sempre comprimidos com LZW, um algoritmo que reduz o tamanho dos dados em até 40%.
 
-https://tenor.com/view/i-declare-bakruptcy-bankrupt-yelling-announce-declare-gif-15663557
+![i-declare-bakruptcy-bankrupt](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/assets/83010918/18f8e17a-de61-45c8-b181-2842f43d01a6)
 
 ##Referencias
 
