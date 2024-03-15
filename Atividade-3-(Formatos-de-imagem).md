@@ -56,10 +56,10 @@ Desse modo, o GIF, em ambas revis√µes (GIF87a e GIF89a), possui as seguintes se√
 ## Exemplo de GIF
 
 ![tenor (1)](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/assets/83010918/c8f6c410-3977-45a9-bbef-60d12abfe3f2)
-
+- The Office S4-E8
 ## Referencias
 
 Murray, James D., and vanRyper, William. Encyclopedia of Graphics File Formats. O'REILLY & AssociATES, INc., CA, USA, 2nd Edition, 1996.
-
+https://tenor.com/pt-BR/view/the-office-gif-26388513
 
 
