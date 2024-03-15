@@ -29,10 +29,10 @@ Atividade em grupo de até 4 pessoas.
 
 `**Entrega**`
 
-    `Quando? Entregar até 19/03/2024 23:59`
-    `Como? Uma pessoa integrante do grupo deve enviar um e-mail para o professor com as informações a seguir:`
-        `Assunto (por favor, coloque exatamente esse texto no assunto do e-mail!): [CompVis07N-2024-1] Entrega da atividade: Semana 3 (Formatos de imagem)`
-        `Corpo do e-mail: inclua a URL de onde o resultado desta atividade foi publicado (incluindo os desafios opcionais, caso aplicável).`
+`Quando? Entregar até 19/03/2024 23:59`
+`Como? Uma pessoa integrante do grupo deve enviar um e-mail para o professor com as informações a seguir:`
+`Assunto (por favor, coloque exatamente esse texto no assunto do e-mail!): [CompVis07N-2024-1] Entrega da atividade: Semana 3 (Formatos de imagem)`
+`Corpo do e-mail: inclua a URL de onde o resultado desta atividade foi publicado (incluindo os desafios opcionais, caso aplicável).`
 
 ## **RESPOSTA**
 
