@@ -59,7 +59,7 @@ Desse modo, o GIF, em ambas revisões (GIF87a e GIF89a), possui as seguintes se�
 - The Office S4-E8
 ## Referencias
 
-- Murray, James D., and vanRyper, William. Encyclopedia of Graphics File Formats. O'REILLY & AssociATES, INc., CA, USA, 2nd Edition, 1996.
-- https://tenor.com/pt-BR/view/the-office-gif-26388513
+* Murray, James D., and vanRyper, William. Encyclopedia of Graphics File Formats. O'REILLY & AssociATES, INc., CA, USA, 2nd Edition, 1996.
+* The Office S4-E8. Disponível em <https://tenor.com/pt-BR/view/the-office-gif-26388513>. Acesso em: 15 de março de 2024.
 
 
