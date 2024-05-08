@@ -43,12 +43,13 @@ Além disso, este formato é capaz de armazenar dados de bitmap com profundidade
 
 Desse modo, o GIF, em ambas revisões (GIF87a e GIF89a), possui as seguintes seções: cabeçalho e tabela de cores (cabeçalho, descritor lógico de tela e tabela global de cores), imagens (descritor local de imagem, tabela local de cores e dados da imagem) e trailer (indica o final do fluxo de dados do GIF).
 
-1
+![Figura GIF-1](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/assets/39320152/c90af30a-2a67-41e3-b4e0-ad74e7df03a9)
 
 Figura GIF-1 de Encyclopedia of Graphics File Formats (Murray e vanRyper, 1996).
 
 ### Exemplo de GIF
-tenor (1)
+
+![The Office S4-E8](https://github.com/CaioSampaio/Computa-o-Visual-07N-2024/assets/39320152/91aa1540-0a50-48e3-92ec-6ffd1e5c3fb4)
 
 The Office S4-E8
 
