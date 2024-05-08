@@ -1,4 +1,5 @@
-Semana 3: Online - Teoria (Formatos de imagem)
+# Semana 3: Online - Teoria (Formatos de imagem)
+
 Atividade em grupo de até 4 pessoas.
 
 **Enunciado**
@@ -28,10 +29,12 @@ Publique o resultado dessa atividade no blog.
 
 Quando? Entregar até 19/03/2024 23:59 Como? Uma pessoa integrante do grupo deve enviar um e-mail para o professor com as informações a seguir: Assunto (por favor, coloque exatamente esse texto no assunto do e-mail!): [CompVis07N-2024-1] Entrega da atividade: Semana 3 (Formatos de imagem) Corpo do e-mail: inclua a URL de onde o resultado desta atividade foi publicado (incluindo os desafios opcionais, caso aplicável).
 
-RESPOSTA
-Caio Sampaio - RA 10391053
-Guilherme Picoli - RA 10389843
-GIF
+## RESPOSTA
+
+### Caio Sampaio - RA 10391053
+### Guilherme Picoli - RA 10389843
+
+### GIF
 O Graphics Interchange Format (GIF) é um formato do tipo Bitmap, com coloração de 8 bits, que utiliza o compressor LZW. Ele foi criado com o objetivo de facilitar a transferência e o armazenamento online de imagens, permitindo a inclusão de múltiplas imagens em um único arquivo, sendo amplamente suportado em diversas plataformas e sistemas, como MS-DOS, Macintosh,UNIX e Amiga.
 
 Com isso, o GIF é baseado em Stream de dados (stream-based), consistindo em uma série de pacotes de dados chamados blocos, que devem ser lidos como um fluxo contínuo de dados. Esses blocos podem ser encontrados em qualquer lugar dentro do arquivo, o que torna difícil encapsular todas as possíveis disposições de dados GIF em estruturas C. Existem várias categorias de blocos, como Graphics Control block, Comment Extension e Application Extension blocks, cada um com diferentes tipos de blocos definidos, sendo o Bitmap um bloco de dados de imagem. Em adição, podem existir sub-blocos, cada um representado por um byte contador, podendo ir de 1 a 255, indicando o número de bytes a seguir, uma sequência de sub-blocos é determinada pelo byte contador sendo igual a zero.
@@ -44,10 +47,11 @@ Desse modo, o GIF, em ambas revisões (GIF87a e GIF89a), possui as seguintes se�
 
 Figura GIF-1 de Encyclopedia of Graphics File Formats (Murray e vanRyper, 1996).
 
-Exemplo de GIF
+### Exemplo de GIF
 tenor (1)
 
 The Office S4-E8
-Referencias
+
+### Referencias
 Murray, James D., and vanRyper, William. Encyclopedia of Graphics File Formats. O'REILLY & AssociATES, INc., CA, USA, 2nd Edition, 1996.
 The Office S4-E8. Disponível em https://tenor.com/pt-BR/view/the-office-gif-26388513. Acesso em: 15 de março de 2024.
