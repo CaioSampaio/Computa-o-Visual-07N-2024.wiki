@@ -108,7 +108,7 @@ Um display de cabeçalho Direct2D.
 Um estado de jogo persistente.
 Reprodução de efeitos sonoros.
 
-## Referências
+### Referências
 
 * Microsoft Learn. Graphics pipeline. Disponível em <https://learn.microsoft.com/en-us/windows/win32/direct3d11/overviews-direct3d-11-graphics-pipeline>. Acesso em: 08 de maio de 2024.
 * Microsoft Learn. Como usar o Direct3D 11. Disponível em <https://learn.microsoft.com/pt-br/windows/win32/direct3d11/how-to-use-direct3d-11>. Acesso em: 08 de maio de 2024.
