@@ -21,41 +21,78 @@
 
 Para que o programa exiba um cubo de cores que gira em um ou mais eixos continuamente, deve-se alterar o looping `while (isRunning)` para atualizar as sua rotação (Rx, Ry, Rz) e Matriz do Modelo (para cada eixo) antes de renderizá-lo.
 
-Assim, derá ser acrescentado o seguinte código:
+Assim, deverá ser acrescentado o seguinte código:
 
 
-   `
-        SDL_Event event; bool isRunning = true;
+   
+
+        SDL_Event event; 
+        bool isRunning = true;
         while (isRunning){
+
                 while (SDL_PollEvent(&event)){
+
                     if (event.type == SDL_QUIT){
+
                         isRunning = false;
                     }
                 }
 
-        // Limpa o buffer (tela) com a cor preta.
-        glClearColor(0.0f, 0.0f, 0.1f, 1.0f);
-        glClear(GL_COLOR_BUFFER_BIT);
+                // Limpa o buffer (tela) com a cor preta.
+                glClearColor(0.0f, 0.0f, 0.1f, 1.0f);
+                glClear(GL_COLOR_BUFFER_BIT);
 
-        // Atualiza a rotação do cubo.
-        rx += 0.5f;
-        ry += 0.5f;
-        rz += 0.5f;
+                // Atualiza a rotação do cubo.
+                rx += 0.5f;
+                ry += 0.5f;
+                rz += 0.5f;
+
+                // Configuração da matriz do modelo.
+                glm_mat4_identity(modelMatrix);
+                glm_translate(modelMatrix, (vec3){ tx, ty, tz });
+                glm_rotate(modelMatrix, glm_rad(rx), (vec3){ 1.0f, 0.0f, 0.0f });
+                glm_rotate(modelMatrix, glm_rad(ry), (vec3){ 0.0f, 1.0f, 0.0f });
+                glm_rotate(modelMatrix, glm_rad(rz), (vec3){ 0.0f, 0.0f, 1.0f });
+                glm_scale(modelMatrix, (vec3){ sx, sy, sz });
+
+                // RenderizaÃ§Ã£o do triÃ¢ngulo.
+                glDrawArrays(GL_TRIANGLES, 0, 3);
+
+                // AtualizaÃ§Ã£o da janela.
+                SDL_GL_SwapWindow(window);
+        }
+
+
+Nele, soma ao valor de cada eixo 0.5f:
+
+                // Atualiza a rotação do cubo.
+                rx += 0.5f;
+                ry += 0.5f;
+                rz += 0.5f;
+
+e faz-se a configuração da Matriz do modelo, instanciando a matriz e indentidade e as transformações:
 
         // Configuração da matriz do modelo.
         glm_mat4_identity(modelMatrix);
         glm_translate(modelMatrix, (vec3){ tx, ty, tz });
+
+Rotacionando os eixo X, Y e Z (com Rx, Ry, Rz criados):
+
         glm_rotate(modelMatrix, glm_rad(rx), (vec3){ 1.0f, 0.0f, 0.0f });
         glm_rotate(modelMatrix, glm_rad(ry), (vec3){ 0.0f, 1.0f, 0.0f });
         glm_rotate(modelMatrix, glm_rad(rz), (vec3){ 0.0f, 0.0f, 1.0f });
+
+e, por fim, instanciando a Escala:
+
         glm_scale(modelMatrix, (vec3){ sx, sy, sz });
 
-        // RenderizaÃ§Ã£o do triÃ¢ngulo.
-        glDrawArrays(GL_TRIANGLES, 0, 3);
-
-        // AtualizaÃ§Ã£o da janela.
-        SDL_GL_SwapWindow(window);
-    }`
+Os demais códigos do looping podem ser mantidos como foram escritos.
 
 ### Referências
 
+* Mr. Santosh E. Draw Color Cube & Spin It using OpenGL Program | Transformation from 2D Program to 3D Program. Disponível em <https://www.youtube.com/watch?v=CrX2C56ue8U>. Acesso em: 27 de maio de 2024. YouTube Vídeo Mídia.
+* Code Imposter. OpenGL Tutorial 3 (QS) – Spinning Orbiting Cubes – Transformations & Lighting. Disponível em <https://www.youtube.com/watch?v=CR-xrnGxCwE>. Acesso em: 27 de maio de 2024. YouTube Vídeo Mídia.
+* Trinity University San Antonio. A Sample Application: Rotating Cube with Color Interpolation. Disponível em <https://cs.trinity.edu/~jhowland/ccsc97j/jglpaper/node3.html>. Acesso em: 27 de maio de 2024.
+* OpenGL. Viewing and Transformations. Disponível em <https://www.khronos.org/opengl/wiki/Viewing_and_Transformations>. Acesso em: 27 de maio de 2024.
+* opengl-tutorial. Tutorial 4: A Colored Cube. Disponível em <https://www.opengl-tutorial.org/beginners-tutorials/tutorial-4-a-colored-cube/>. Acesso em: 27 de maio de 2024.
+* gamedev.net. Spinning Cube. Disponível em <https://www.gamedev.net/tutorials/programming/graphics/spinning-cube-r1681/>. Acesso em: 27 de maio de 2024.
